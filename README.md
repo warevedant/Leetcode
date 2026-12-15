@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0263-ugly-number](https://github.com/warevedant/Leetcode/tree/master/0263-ugly-number) |
 | [0415-add-strings](https://github.com/warevedant/Leetcode/tree/master/0415-add-strings) |
 | [0877-stone-game](https://github.com/warevedant/Leetcode/tree/master/0877-stone-game) |
+| [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/warevedant/Leetcode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [2427-number-of-common-factors](https://github.com/warevedant/Leetcode/tree/master/2427-number-of-common-factors) |
 | [2523-closest-prime-numbers-in-range](https://github.com/warevedant/Leetcode/tree/master/2523-closest-prime-numbers-in-range) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/warevedant/Leetcode/tree/master/3658-gcd-of-odd-and-even-sums) |
