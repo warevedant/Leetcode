@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/warevedant/Leetcode/tree/master/0344-reverse-string) |
 | [0415-add-strings](https://github.com/warevedant/Leetcode/tree/master/0415-add-strings) |
 | [0680-valid-palindrome-ii](https://github.com/warevedant/Leetcode/tree/master/0680-valid-palindrome-ii) |
+| [0796-rotate-string](https://github.com/warevedant/Leetcode/tree/master/0796-rotate-string) |
 | [0844-backspace-string-compare](https://github.com/warevedant/Leetcode/tree/master/0844-backspace-string-compare) |
 | [0925-long-pressed-name](https://github.com/warevedant/Leetcode/tree/master/0925-long-pressed-name) |
 | [1446-consecutive-characters](https://github.com/warevedant/Leetcode/tree/master/1446-consecutive-characters) |
@@ -180,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String Matching
 |  |
 | ------- |
+| [0796-rotate-string](https://github.com/warevedant/Leetcode/tree/master/0796-rotate-string) |
 | [1668-maximum-repeating-substring](https://github.com/warevedant/Leetcode/tree/master/1668-maximum-repeating-substring) |
 ## Divide and Conquer
 |  |
